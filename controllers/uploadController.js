@@ -2,9 +2,6 @@ const Image = require('../models/Image');
 const cloudinary = require('../config/cloudinary');
 const path = require('path');
 
-// Note: replaced the old `datauri` dependency with a small helper that
-// builds a base64 data URI from the uploaded buffer. This avoids the
-// external dependency and the runtime "DataUri is not a constructor" issue.
 
 // Upload single image
 const uploadImage = async (req, res) => {
