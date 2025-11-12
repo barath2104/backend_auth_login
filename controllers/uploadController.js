@@ -6,9 +6,6 @@ const path = require('path');
 // Upload single image
 const uploadImage = async (req, res) => {
   try {
-    console.log('Upload started...');
-    console.log('File received:', req.file);
-
     if (!req.file) {
       return res.status(400).json({ error: 'No file uploaded' });
     }

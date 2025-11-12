@@ -7,6 +7,7 @@ dotenv.config();
 
 const connectDB = require('./config/database');
 const uploadRoutes = require('./routes/uploadRoutes');
+const authRoutes = require('./routes/authRoutes');
 const multer = require('multer'); // IMPORTANT: Add this line
 
 // Connect to database
@@ -19,6 +20,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Routes
+app.use('/api/auth', authRoutes);
 app.use('/api', uploadRoutes);
 
 // Home route
